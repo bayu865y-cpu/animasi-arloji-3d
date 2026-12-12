@@ -1,0 +1,14 @@
+Arloji Masinis yang Tidak Pernah Telat
+Naskah final — 129 kata, 9 beat, 54,43 detik, 1.633 frame @30 fps, pace 2,37 kata/dtk.
+Lead: Pak Bara (engineer, baru). Dunia: stasiun kereta kecil. Prop hero: arloji saku emas.
+Gaya A long-take, 33 framing, 7/7 ukuran. Suara rencana: 00 (ditunda).
+
+1. hook — Di stasiun kecil ini, ada arloji yang tidak pernah telat, bahkan saat keretanya belum datang.
+2. tokoh — Arloji itu milik Pak Bara, masinis kereta pukul lima, yang selalu memeriksa jamnya sebelum berangkat.
+3. korban1 — Pak Tuan datang paling pagi, tapi arloji itu sudah pukul lima, padahal stasiun masih sepi.
+4. korban2 — Pak Bos datang lebih pagi, arloji itu tetap pukul lima, padahal loket masih terkunci rapat.
+5. semua — Semua penumpang heran, hanya arloji itu yang selalu tepat, tidak ada yang tahu sebabnya.
+6. selidik — Pak Kondektur mengintip dari jendela loket, dan melihat satu hal yang aneh sekali.
+7. temu — Ternyata jarum arloji Pak Bara macet di angka lima, sejak sepuluh tahun yang lalu.
+8. penjelasan — Yang membuat kereta selalu tepat bukan arlojinya, tapi Pak Bara yang berangkat mengikuti arloji itu.
+9. end — Pagi depannya Pak Bara mengganti arloji itu, dan keretanya tetap berangkat pukul lima.
